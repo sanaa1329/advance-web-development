@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1f1c2c, #928dab);
+}
+
+/* Container */
+.container {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  color: #fff;
+  width: 350px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+}
+
+/* Title */
+h1 {
+  margin-bottom: 20px;
+  font-size: 28px;
+  background: linear-gradient(45deg, #00f5ff, #ff00d4);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+/* Buttons */
+.choices button {
+  font-size: 30px;
+  width: 70px;
+  height: 70px;
+  margin: 10px;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  background: rgba(255,255,255,0.2);
+  color: #fff;
+  transition: 0.3s;
+}
+
+.choices button:hover {
+  transform: scale(1.2);
+  box-shadow: 0 0 20px #00f5ff;
+}
+
+/* Result */
+#result {
+  margin-top: 20px;
+  font-size: 18px;
+  min-height: 50px;
+}
+
+/* Score */
+.score {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-around;
+}
+
+.score p {
+  padding: 10px 15px;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.2);
+}
+
+/* Win/Lose Highlight */
+.win {
+  background: rgba(0,255,0,0.3);
+}
+
+.lose {
+  background: rgba(255,0,0,0.3);
+}
+
+/* Reset Button */
+.reset-btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  background: #ff4b5c;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.reset-btn:hover {
+  background: #ff1e3c;
+  transform: scale(1.1);
+}
